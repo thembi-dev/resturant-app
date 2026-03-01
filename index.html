@@ -3,21 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restaurant Ordering App</title>
+    <title>Thembinkosi | Learning Journal</title>
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <header>
-        <h1>Restaurant Menu</h1>
-    </header>
-    <main>
-        <section id="menu-container"></section>
-        <section id="order-container">
-            <h2>Your Order:</h2>
-            <ul id="order-list"></ul>
-            <p id="total-price"></p>
-        </section>
-    </main>
-    <script type="module"src= index.js></script>
+
+<header class="header">
+    <div class="logo">TK Dev</div>
+
+    <nav class="nav" id="nav">
+        <ul class="nav-links">
+            <li><a href="#" data-page="home" class="nav-link active-link">Home</a></li>
+            <li><a href="#" data-page="about" class="nav-link">About</a></li>
+            <li><a href="#" data-page="contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="controls">
+        <button id="themeToggle">🌙</button>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</header>
+
+<section id="home" class="page active">
+
+    <div class="hero">
+        <img src="https://libcsp.com/images/2024/phonelocator/May/article_2_2.webp">
+        <div class="hero-text">
+            <h1>My Frontend Journey</h1>
+            <p>I’m Thembinkosi Kholisa — building responsive, modern web apps with confidence.</p>
+        </div>
+    </div>
+
+    <div class="blog-grid" id="blogGrid"></div>
+
+</section>
+
+<section id="about" class="page">
+    <div class="content">
+        <h2>About Me</h2>
+        <p>I am mastering JavaScript, CSS Grid and responsive design through real projects.
+        My goal is to become a professional frontend developer and build powerful e-commerce platforms.</p>
+    </div>
+</section>
+
+<section id="contact" class="page">
+    <div class="content">
+        <h2>Contact</h2>
+        <p>Email: thembinkosi.dev@email.com</p>
+        <p>GitHub: github.com/thembinkosi</p>
+    </div>
+</section>
+
+<script src="index.js"></script>
 </body>
 </html>
